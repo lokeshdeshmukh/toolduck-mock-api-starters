@@ -1,0 +1,34 @@
+{
+  "scenarios": {
+    "success_201": {
+      "status": 201,
+      "header": "X-Mock-Scenario: success",
+      "body": {
+        "order_id": "{{uuid}}",
+        "customer_name": "{{body.name}}",
+        "status": "confirmed",
+        "total_inr": "{{random.integer}}",
+        "created_at": "{{timestamp}}"
+      }
+    },
+    "validation_error_422": {
+      "status": 422,
+      "header": "X-Mock-Scenario: validation-error",
+      "body": {
+        "error": "validation_failed",
+        "message": "Shipping postal PIN code must be 6 digits.",
+        "fields": {
+          "pincode": "Invalid 6-digit Indian PIN code"
+        }
+      }
+    },
+    "rate_limited_429": {
+      "status": 429,
+      "header": "X-Mock-Scenario: rate-limited",
+      "body": {
+        "error": "too_many_requests",
+        "retry_after_seconds": 30
+      }
+    }
+  }
+}

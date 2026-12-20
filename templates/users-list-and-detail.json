@@ -1,0 +1,19 @@
+{
+  "request_id": "{{uuid}}",
+  "page": "{{query.page}}",
+  "users": [
+    {
+      "id": 1,
+      "name": "Ada Lovelace",
+      "email": "ada@example.com",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Alan Turing",
+      "email": "alan@example.com",
+      "role": "developer"
+    }
+  ],
+  "generated_at": "{{timestamp}}"
+}
