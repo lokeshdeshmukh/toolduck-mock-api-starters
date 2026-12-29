@@ -1,0 +1,15 @@
+{
+  "items": [
+    {
+      "$repeat": 5,
+      "id": "{{index1}}",
+      "uuid": "{{uuid}}",
+      "name": "{{random.name}}",
+      "email": "{{random.email}}",
+      "score": "{{random.integer(60,100)}}",
+      "createdAt": "{{iso}}"
+    }
+  ],
+  "page": "{{query.page}}",
+  "total": 5
+}
